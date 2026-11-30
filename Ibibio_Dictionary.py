@@ -12,7 +12,7 @@ ibibio_dictionary = {
     "Rice":"Edesi",
     "Chief":"Obong",
     "Hand":"Ubok",
-    "Leg":"Ukot",
+    "God":"Bong",
     "Eyes":"Eyin",
     "Water":"Mmon",
     "Rain":"Edim",
